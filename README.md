@@ -54,6 +54,10 @@ Technologies I work with or explore across my projects and learning.
 
 <img src="https://skillicons.dev/icons?i=nodejs,dotnet,postgres,sqlite,flutter&theme=dark" alt="Node.js, .NET, PostgreSQL, SQLite, Flutter"/>
 
+**Security environments**
+
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+
 **Development environments**
 
 <img src="https://skillicons.dev/icons?i=vscode,raspberrypi&theme=dark" alt="VS Code, Raspberry Pi"/>
