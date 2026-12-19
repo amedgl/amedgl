@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:123b40,100:008f83&height=210&section=header&text=Amed%20G%C3%BCl&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Cybersecurity%20%7C%20Software%20Development%20%7C%20Open%20Source&descSize=15&descAlignY=62" alt="Amed Gül — Cybersecurity and Software Development"/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Amed%20G%C3%BCl-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amedgul)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn%20%7C%20Amed%20G%C3%BCl-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amedgul)
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amedgl)
 
 **Building software with security in mind.**
@@ -93,13 +93,11 @@ Technologies I work with or explore across my projects and learning.
 
 </div>
 
-## 07 / Connect
+## 07 / Collaboration
 
 Interested in open-source collaboration, secure software and knowledge sharing.
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/Connect%20on-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amedgul)
 
 **Learn continuously · Build securely · Test responsibly**
 
