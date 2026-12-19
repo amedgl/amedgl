@@ -56,7 +56,7 @@ Technologies I work with or explore across my projects and learning.
 
 **Backend, databases & application development**
 
-<img src="https://skillicons.dev/icons?i=nodejs,dotnet,postgres,sqlite,flutter&theme=dark" alt="Node.js, .NET, PostgreSQL, SQLite, Flutter"/>
+<img src="https://skillicons.dev/icons?i=nodejs,dotnet,postgres,sqlite&theme=dark" alt="Node.js, .NET, PostgreSQL, SQLite"/>
 
 **Development environments**
 
