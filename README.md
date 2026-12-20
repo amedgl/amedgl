@@ -89,7 +89,7 @@ Technologies I work with or explore across my projects and learning.
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=amedgl&show_icons=true&theme=github_dark&hide_border=true&title_color=2dd4bf&icon_color=2dd4bf" alt="GitHub statistics"/>
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amedgl&layout=compact&theme=github_dark&hide_border=true&title_color=2dd4bf" alt="Top languages"/>
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=amedgl&bg_color=0d1117&color=2dd4bf&line=008f83&point=ffffff&hide_border=true&area=true" alt="GitHub contribution activity"/>
+<img width="98%" src="./assets/contribution-activity.svg" alt="GitHub contribution activity"/>
 
 </div>
 
