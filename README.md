@@ -74,11 +74,12 @@ Technologies I work with or explore across my projects and learning.
 
 </div>
 
-## 05 / Featured project
+## 05 / Featured projects
 
-| Project | Focus | Repository |
-| :--- | :--- | :--- |
-| **Hydria** | Security-related open-source tooling | [Explore project](https://github.com/amedgl/hydria) |
+| Project | Language | Stars | Last updated (UTC) |
+| :--- | :--- | ---: | :--- |
+| [hydria-wordlist-ai](https://github.com/amedgl/hydria-wordlist-ai) | Go | ⭐ 5 | 2026-12-20 |
+| [Subzeon](https://github.com/amedgl/Subzeon) | Go | ⭐ 0 | 2026-12-20 |
 
 [Explore all repositories →](https://github.com/amedgl?tab=repositories)
 
